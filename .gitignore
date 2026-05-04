@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Security keys (do not commit real keys)
+src/main/resources/keys/*.pem
+!src/main/resources/keys/*.example.pem
